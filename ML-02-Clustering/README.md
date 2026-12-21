@@ -135,3 +135,6 @@ EEG_Clustering_Project/
 โปรเจกต์นี้แสดงให้เห็นถึงการนำ Machine Learning มาใช้ในการจัดกลุ่มข้อมูล EEG จำลองด้วย K-Means Clustering โดยสามารถแบ่งข้อมูลออกเป็น 3 กลุ่ม และแสดงผลผ่านกราฟ PCA พร้อมประเมินคุณภาพด้วย Silhouette Score
 
 โปรเจกต์นี้เป็นการทดลองเพื่อศึกษาเทคนิคการจัดกลุ่มข้อมูลเบื้องต้น ไม่ใช่เครื่องมือวิเคราะห์หรือวินิจฉัยทางการแพทย์
+
+<img width="2830" height="2069" alt="clustering_graph" src="https://github.com/user-attachments/assets/944cd822-3126-4618-804d-f0927359a507" />
+
